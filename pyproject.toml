@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ssh-mac-healer"
+version = "0.1.0"
+description = "Zero-dependency cross-platform LAN SSH healer: finds machines by physical NIC MAC address after router DHCP changes and updates ~/.ssh/config HostName entries automatically."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "TJ NOVA LTD", email = "info@tjnovaltd.com" }]
+keywords = ["ssh", "ssh-config", "homelab", "lan", "dhcp", "arp", "mac-address", "devops", "networking"]
+
+[project.scripts]
+ssh-mac-healer = "ssh_mac_healer.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
